@@ -1,0 +1,49 @@
+{
+  "global_keywords": [
+    "关键字1",
+    "关键字2",
+    "keyword1",
+    "keyword2"
+  ],
+  "websites": [
+    {
+      "name": "示例网站",
+      "url": "https://example.com",
+      "check_interval": 60,
+      "crawl_all_pages": false,
+      "max_pages": 50,
+      "max_depth": 3,
+      "allowed_domains": [],
+      "exclude_patterns": [
+        "/admin",
+        "/login",
+        "/logout",
+        ".pdf",
+        ".jpg",
+        ".png",
+        ".gif"
+      ],
+      "include_patterns": [],
+      "case_sensitive": false,
+      "regex_mode": false
+    }
+  ],
+  "notifications": {
+    "email": {
+      "enabled": false,
+      "smtp_server": "smtp.gmail.com",
+      "smtp_port": 587,
+      "username": "your_email@gmail.com",
+      "password": "your_app_password",
+      "to_emails": [
+        "recipient@gmail.com"
+      ]
+    }
+  },
+  "request_settings": {
+    "timeout": 30,
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36"
+    }
+  }
+}
